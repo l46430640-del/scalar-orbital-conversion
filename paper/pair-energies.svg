@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="254pt" height="150pt" viewBox="0 0 254 150"
+     role="img" aria-labelledby="title description">
+  <title id="title">Resonant conversion of two bound particles</title>
+  <desc id="description">Two A particles in 211 convert to two B particles,
+    one in 211 and one in 311. Their energies straddle the initial energy
+    equally; both lie below the B escape threshold. Equatorial orbital
+    portraits at right share a length scale. Only 311 has a radial node.</desc>
+  <defs>
+    <!-- Peak-normalized |psi| on the equator; r in light-species Bohr radii. -->
+    <radialGradient id="ink-211" cx="50%" cy="50%" r="50%">
+      <stop offset="0.00000000" stop-color="#ffffff"/>
+      <stop offset="0.01388889" stop-color="#b9d1da"/>
+      <stop offset="0.02777778" stop-color="#84afbd"/>
+      <stop offset="0.04166667" stop-color="#5c95a7"/>
+      <stop offset="0.05555556" stop-color="#408298"/>
+      <stop offset="0.06944444" stop-color="#2c758d"/>
+      <stop offset="0.08333333" stop-color="#206d87"/>
+      <stop offset="0.09722222" stop-color="#196883"/>
+      <stop offset="0.11111111" stop-color="#176782"/>
+      <stop offset="0.12500000" stop-color="#196883"/>
+      <stop offset="0.13888889" stop-color="#1d6b85"/>
+      <stop offset="0.15277778" stop-color="#246f89"/>
+      <stop offset="0.16666667" stop-color="#2c758d"/>
+      <stop offset="0.18055556" stop-color="#357b92"/>
+      <stop offset="0.19444444" stop-color="#3f8198"/>
+      <stop offset="0.20833333" stop-color="#4a889d"/>
+      <stop offset="0.22222222" stop-color="#548fa3"/>
+      <stop offset="0.23611111" stop-color="#5f96a9"/>
+      <stop offset="0.25000000" stop-color="#699dae"/>
+      <stop offset="0.26388889" stop-color="#74a4b4"/>
+      <stop offset="0.27777778" stop-color="#7eaab9"/>
+      <stop offset="0.29166667" stop-color="#87b0be"/>
+      <stop offset="0.30555556" stop-color="#90b6c3"/>
+      <stop offset="0.31944444" stop-color="#99bcc8"/>
+      <stop offset="0.33333333" stop-color="#a1c1cc"/>
+      <stop offset="0.34722222" stop-color="#a8c6d0"/>
+      <stop offset="0.36111111" stop-color="#b0cbd4"/>
+      <stop offset="0.37500000" stop-color="#b6cfd8"/>
+      <stop offset="0.38888889" stop-color="#bcd3db"/>
+      <stop offset="0.40277778" stop-color="#c2d7de"/>
+      <stop offset="0.41666667" stop-color="#c7dbe1"/>
+      <stop offset="0.43055556" stop-color="#ccdee4"/>
+      <stop offset="0.44444444" stop-color="#d1e1e6"/>
+      <stop offset="0.47222222" stop-color="#d9e6ea"/>
+      <stop offset="0.50000000" stop-color="#dfeaee"/>
+      <stop offset="0.52777778" stop-color="#e5eef1"/>
+      <stop offset="0.55555556" stop-color="#eaf1f4"/>
+      <stop offset="0.58333333" stop-color="#eef4f6"/>
+      <stop offset="0.61111111" stop-color="#f1f6f7"/>
+      <stop offset="0.63888889" stop-color="#f3f7f9"/>
+      <stop offset="0.66666667" stop-color="#f6f9fa"/>
+      <stop offset="0.69444444" stop-color="#f7fafb"/>
+      <stop offset="0.72222222" stop-color="#f9fbfc"/>
+      <stop offset="0.75000000" stop-color="#fafcfc"/>
+      <stop offset="0.77777778" stop-color="#fbfcfd"/>
+      <stop offset="0.80555556" stop-color="#fcfdfd"/>
+      <stop offset="0.83333333" stop-color="#fcfdfe"/>
+      <stop offset="0.86111111" stop-color="#fdfefe"/>
+      <stop offset="0.88888889" stop-color="#fdfefe"/>
+      <stop offset="0.91666667" stop-color="#fefefe"/>
+      <stop offset="0.94444444" stop-color="#fefefe"/>
+      <stop offset="0.97222222" stop-color="#fefeff"/>
+      <stop offset="1.00000000" stop-color="#feffff"/>
+    </radialGradient>
+    <radialGradient id="ink-311" cx="50%" cy="50%" r="50%">
+      <stop offset="0.00000000" stop-color="#ffffff"/>
+      <stop offset="0.00833333" stop-color="#b5cfd7"/>
+      <stop offset="0.01666667" stop-color="#7daab9"/>
+      <stop offset="0.02500000" stop-color="#548fa3"/>
+      <stop offset="0.03333333" stop-color="#377c93"/>
+      <stop offset="0.04166667" stop-color="#247089"/>
+      <stop offset="0.05000000" stop-color="#1a6984"/>
+      <stop offset="0.05833333" stop-color="#176782"/>
+      <stop offset="0.05857864" stop-color="#176782"/>
+      <stop offset="0.06666667" stop-color="#196983"/>
+      <stop offset="0.07500000" stop-color="#206d87"/>
+      <stop offset="0.08333333" stop-color="#2a748c"/>
+      <stop offset="0.09166667" stop-color="#377c93"/>
+      <stop offset="0.10000000" stop-color="#46869b"/>
+      <stop offset="0.10833333" stop-color="#5690a4"/>
+      <stop offset="0.11666667" stop-color="#679bad"/>
+      <stop offset="0.12500000" stop-color="#78a6b6"/>
+      <stop offset="0.13333333" stop-color="#89b2bf"/>
+      <stop offset="0.14166667" stop-color="#9abdc9"/>
+      <stop offset="0.15000000" stop-color="#abc8d2"/>
+      <stop offset="0.15833333" stop-color="#bbd2da"/>
+      <stop offset="0.16666667" stop-color="#cadce3"/>
+      <stop offset="0.17500000" stop-color="#d9e6ea"/>
+      <stop offset="0.18333333" stop-color="#e6eff2"/>
+      <stop offset="0.19166667" stop-color="#f3f7f9"/>
+      <stop offset="0.20000000" stop-color="#ffffff"/>
+      <stop offset="0.20833333" stop-color="#f4f8f9"/>
+      <stop offset="0.21666667" stop-color="#eaf1f4"/>
+      <stop offset="0.22500000" stop-color="#e1ebef"/>
+      <stop offset="0.23333333" stop-color="#d9e6eb"/>
+      <stop offset="0.24166667" stop-color="#d2e1e7"/>
+      <stop offset="0.25000000" stop-color="#cbdde3"/>
+      <stop offset="0.25833333" stop-color="#c6d9e0"/>
+      <stop offset="0.26666667" stop-color="#c1d6de"/>
+      <stop offset="0.28333333" stop-color="#b9d1d9"/>
+      <stop offset="0.30000000" stop-color="#b4ced7"/>
+      <stop offset="0.31666667" stop-color="#b1ccd5"/>
+      <stop offset="0.33333333" stop-color="#afcbd4"/>
+      <stop offset="0.34142136" stop-color="#afcbd4"/>
+      <stop offset="0.35000000" stop-color="#afcbd4"/>
+      <stop offset="0.36666667" stop-color="#b0ccd5"/>
+      <stop offset="0.38333333" stop-color="#b3cdd6"/>
+      <stop offset="0.40000000" stop-color="#b5cfd7"/>
+      <stop offset="0.41666667" stop-color="#b9d1d9"/>
+      <stop offset="0.43333333" stop-color="#bcd3db"/>
+      <stop offset="0.45000000" stop-color="#c0d6dd"/>
+      <stop offset="0.46666667" stop-color="#c4d8df"/>
+      <stop offset="0.48333333" stop-color="#c8dbe1"/>
+      <stop offset="0.50000000" stop-color="#ccdee4"/>
+      <stop offset="0.51666667" stop-color="#d0e0e6"/>
+      <stop offset="0.53333333" stop-color="#d4e3e8"/>
+      <stop offset="0.55000000" stop-color="#d7e5ea"/>
+      <stop offset="0.56666667" stop-color="#dbe7ec"/>
+      <stop offset="0.58333333" stop-color="#dee9ed"/>
+      <stop offset="0.60000000" stop-color="#e1ebef"/>
+      <stop offset="0.61666667" stop-color="#e4edf0"/>
+      <stop offset="0.63333333" stop-color="#e6eff2"/>
+      <stop offset="0.65000000" stop-color="#e9f1f3"/>
+      <stop offset="0.66666667" stop-color="#ebf2f4"/>
+      <stop offset="0.68333333" stop-color="#edf3f5"/>
+      <stop offset="0.70000000" stop-color="#eff4f6"/>
+      <stop offset="0.71666667" stop-color="#f1f6f7"/>
+      <stop offset="0.73333333" stop-color="#f2f7f8"/>
+      <stop offset="0.75000000" stop-color="#f4f7f9"/>
+      <stop offset="0.76666667" stop-color="#f5f8f9"/>
+      <stop offset="0.78333333" stop-color="#f6f9fa"/>
+      <stop offset="0.80000000" stop-color="#f7fafb"/>
+      <stop offset="0.81666667" stop-color="#f8fafb"/>
+      <stop offset="0.83333333" stop-color="#f9fbfc"/>
+      <stop offset="0.85000000" stop-color="#f9fbfc"/>
+      <stop offset="0.86666667" stop-color="#fafcfc"/>
+      <stop offset="0.88333333" stop-color="#fbfcfd"/>
+      <stop offset="0.90000000" stop-color="#fbfcfd"/>
+      <stop offset="0.91666667" stop-color="#fcfdfd"/>
+      <stop offset="0.93333333" stop-color="#fcfdfd"/>
+      <stop offset="0.95000000" stop-color="#fcfdfe"/>
+      <stop offset="0.96666667" stop-color="#fdfdfe"/>
+      <stop offset="0.98333333" stop-color="#fdfefe"/>
+      <stop offset="1.00000000" stop-color="#fdfefe"/>
+    </radialGradient>
+  </defs>
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="Paper">
+    <rect width="254" height="150" fill="#ffffff"/>
+  </g>
+  <g id="energy-scale" inkscape:groupmode="layer" inkscape:label="Energy axis and guides"
+     fill="none" stroke-linecap="round" stroke="#42474a">
+    <path d="M 16,143 V 13" stroke-width="0.8"/>
+    <path d="M 13.8,17 L 16,12.2 L 18.2,17" stroke-width="0.8" stroke-linejoin="round"/>
+    <line id="escape" x1="118" x2="249" y1="16" y2="16" stroke="#747a7b"
+          stroke-width="0.70" stroke-dasharray="3 2.4"/>
+    <path id="mid-guide" d="M 76,94 H 86 M 109,94 H 171" stroke="#959b9b"
+          stroke-width="0.65" stroke-dasharray="0.75 2"/>
+    <g id="equal-gaps" stroke="#626768" stroke-width="0.65">
+      <line x1="171" x2="171" y1="64" y2="124"/>
+      <path d="M 168.6,64 H 173.4 M 168.6,94 H 173.4 M 168.6,124 H 173.4"/>
+    </g>
+  </g>
+  <g id="occupations" inkscape:groupmode="layer" inkscape:label="Orbit energies and particles">
+    <g id="A211" fill="#9b4432" stroke="#9b4432">
+      <line x1="29" x2="76" y1="94" y2="94" stroke-width="1.4"/>
+      <circle cx="47.6" cy="94" r="2.9" stroke="none"/>
+      <circle cx="57.4" cy="94" r="2.9" stroke="none"/>
+    </g>
+    <g id="B311" fill="#176782" stroke="#176782">
+      <line x1="124" x2="161" y1="64" y2="64" stroke-width="1.4"/>
+      <circle cx="142.5" cy="64" r="2.9" stroke="none"/>
+    </g>
+    <g id="B211" fill="#176782" stroke="#176782">
+      <line x1="124" x2="161" y1="124" y2="124" stroke-width="1.4"/>
+      <circle cx="142.5" cy="124" r="2.9" stroke="none"/>
+    </g>
+    <path id="pair-arrow" d="M 88,92.3 H 106.5 L 103.5,89.7 M 106.5,95.7 H 88 L 91,98.3"
+          fill="none" stroke="#303536" stroke-width="1.0"
+          stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="orbitals" inkscape:groupmode="layer" inkscape:label="Equatorial orbitals of B" data-bohr-radius="1.2">
+    <!-- Both windows use 1.2 pt per a_B. Only the displayed tail radius differs. -->
+    <circle id="orbital-311" cx="216.5" cy="64" r="36" fill="url(#ink-311)"/>
+    <circle id="orbital-211" cx="216.5" cy="124" r="21.6" fill="url(#ink-211)"/>
+  </g>
+  <g id="labels" inkscape:groupmode="layer" inkscape:label="Editable labels" fill="#25272b">
+    <g font-family="DejaVu Sans, Arial, sans-serif" font-size="8.3">
+      <text x="0" y="0" transform="translate(10 80) rotate(-90)" text-anchor="middle">Particle energy</text>
+      <text x="183.5" y="10.3" text-anchor="middle">B escape threshold</text>
+    </g>
+    <g font-family="DejaVu Serif, Times New Roman, serif" font-size="11" text-anchor="middle">
+      <text x="52.5" y="107.2"><tspan font-style="italic">A</tspan><tspan dy="2" font-size="7.6">211</tspan></text>
+      <text x="142.5" y="77.2"><tspan font-style="italic">B</tspan><tspan dy="2" font-size="7.6">311</tspan></text>
+      <text x="142.5" y="137.2"><tspan font-style="italic">B</tspan><tspan dy="2" font-size="7.6">211</tspan></text>
+      <g font-size="8.3" fill="#444a4b">
+        <text x="163.6" y="81.8">&#916;</text>
+        <text x="163.6" y="111.8">&#916;</text>
+      </g>
+    </g>
+  </g>
+</svg>

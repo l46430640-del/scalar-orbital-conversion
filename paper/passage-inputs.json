@@ -1,0 +1,21 @@
+{
+  "description": "One row for each cloud in Table S1, in printed order. Populations are in units of the row's N_ref. Initial hole mass and angular momentum are in units of M_ref and G M_ref^2. N_A,0/N_ref = exp(log_seed_A); N_B,0 = seed_ratio times N_A,0. The two populations at the crossing are ordered A211, B211.",
+  "log_seed_A": -180,
+  "u_start": -60,
+  "u_end": 20,
+  "nu_dot_T2": -1,
+  "radial_PN_c": [-0.13344098268027493, -0.11824870724695281, -0.04060243864794905, -0.025946441430568096],
+  "carrier_e0_g": {
+    "calibrated": [-0.13173206140565646, 0.07284018491238511],
+    "alpha09": [-0.1319497681736448, 0.07279079889372594],
+    "unequal": [-0.13173206140565646, 0.07284018491238511],
+    "half_cloud": [-0.12878452787714695, 0.07137563953681719]
+  },
+  "positive_energy_factor": 0.95,
+  "rows": [
+    {"case": "calibrated", "alpha": 0.08, "f": 0.032, "d": 0.00023367585760774223, "seed_ratio": 1, "initial_M": 1.0319698804098418, "initial_J": 0.7120124804992201, "populations_at_crossing": [0.49582174065717627, 0.35215742699548264], "mu_A_T": 147449320.31187046, "eta_T": -0.07387042267956948, "kappa_T": -1710.9816569416469, "delta_c_T": -4.5338803548817414e-11},
+    {"case": "alpha09", "alpha": 0.09, "f": 0.032, "d": 0.00029574600728479874, "seed_ratio": 1, "initial_M": 1.0319618227205467, "initial_J": 0.7042576090232038, "populations_at_crossing": [0.5712238236421281, 0.3732502759904802], "mu_A_T": 134096207.00756384, "eta_T": -0.12579588197639704, "kappa_T": -2011.5852919536437, "delta_c_T": 1.9188903512227976e-11},
+    {"case": "unequal", "alpha": 0.08, "f": 0.032, "d": 0.00023367585760774223, "seed_ratio": 3, "initial_M": 1.0319698804098418, "initial_J": 0.7120124804992201, "populations_at_crossing": [0.26838024731960547, 0.5725175788644574], "mu_A_T": 144786290.77933323, "eta_T": -0.0611962296419452, "kappa_T": -1662.4364372725427, "delta_c_T": 2.1912768443142723e-11},
+    {"case": "half_cloud", "alpha": 0.08, "f": 0.016, "d": 0.00022896895802080686, "seed_ratio": 1, "initial_M": 1.0159851321871798, "initial_J": 0.51201248049922, "populations_at_crossing": [0.4936308866844177, 0.3620303271326563], "mu_A_T": 301393004.7717261, "eta_T": -0.08067607339541968, "kappa_T": -1924.613874702373, "delta_c_T": 4.2295140504518185e-12}
+  ]
+}

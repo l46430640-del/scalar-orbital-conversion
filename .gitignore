@@ -1,0 +1,7 @@
+/.venv/
+/.env
+/runs/
+/paper/*.pdf
+__pycache__/
+*.py[cod]
+*.log

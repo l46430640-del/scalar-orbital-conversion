@@ -1,0 +1,2345 @@
+{
+  "restricted_columns": [
+    "tau",
+    "pump_A",
+    "pump_B",
+    "radial_frequency_0",
+    "radial_frequency_1"
+  ],
+  "slow_columns": [
+    "tau",
+    "inclusive_B",
+    "inclusive_twice_shell"
+  ],
+  "trace_columns": [
+    "elapsed_tau",
+    "bound_B",
+    "horizon_B",
+    "escaped_B",
+    "bound_shell",
+    "horizon_K_plus_escape_K",
+    "bound_number",
+    "abs_Q_squared",
+    "radial_number"
+  ],
+  "cases": {
+    "calibrated": {
+      "trace": "calibrated.json.gz",
+      "sha256": "e720f51e9544cc39b4958cd9fdfaf7c5c33454537f9fa1f0ee7357400010c53b",
+      "formation_trace": "calibrated_formation.json.gz",
+      "formation_sha256": "5ffe80f8eb8ac28f5817931c521d2beab93de9ee7d6b312e254d5197d204c6f0",
+      "fraction": 0.032,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.6685802793289066,
+      "conversion": true,
+      "control_clock": false,
+      "clock_width": 30197.620799871074,
+      "absolute_start": 1456434485.574684,
+      "elapsed_in_clock_units": 60.00000000000042,
+      "initial_net": 5.719944152106408e-06,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 1,
+        "alpha": 0.08,
+        "deficit": 0.00023367585760774223,
+        "seed_ratio": 1.0,
+        "pump_population": [
+          0.49582174065717627,
+          0.35215742699548264
+        ],
+        "tau": 1457642390.4066787,
+        "T": 30197.620799871074,
+        "slope": -1.0966159176614592e-09,
+        "eta": -2.4462332039047547e-06,
+        "kappa": -0.05665948547009213,
+        "chirp": 0.0631451215673602,
+        "prediction": 0.008083233912313862,
+        "prediction_start_minus40": 0.008083210045525365,
+        "other_mode_gap": 0.008977008707559232
+      },
+      "measured": {
+        "net": 0.008141881447237615,
+        "max_abs_net": 0.011878650019702208,
+        "bound_fraction": 0.42483492798700845,
+        "quadrupole_squared": 0.0022346879959026047,
+        "maximum_radial": 0.005869714679535719
+      },
+      "crossings": [
+        {
+          "tau": 1457642390.4066787,
+          "N": 0.8479791676526589,
+          "branch": 0
+        }
+      ],
+      "slow_max_sampled_abs_net": 5.719944152106408e-06,
+      "number_balance_error_slow": 5.02282759828887e-09,
+      "max_slow_count_discrepancy": 2.0818408386080733e-09,
+      "slow_final_shell_count": 5.720236365582047e-06,
+      "number_balance_error_full": 5.355715870791755e-13,
+      "max_angular_seeded": 2.795513596161349e-28,
+      "log_angular_pump_probe_at_end": -155.3523483128489,
+      "max_isolated_mobility_error": 0.00011335688963165502,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.00023743939537031381,
+        "0.5": 0.0002358689922532764,
+        "0.75": 0.00023429331950920428,
+        "0.9": 0.00023334810935253297,
+        "0.95": 0.00023303315938957907,
+        "0.985": 0.00023281273259395175
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 1.976715756327919e-07,
+        "transition_311_to_211": 7.113720549282531e-08
+      },
+      "spectators": {
+        "order": 40,
+        "max_n": 8,
+        "energy_nodes": 9,
+        "end_tau": 1458246342.8226762,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 0.00023287359270181407
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 26.317013817503604,
+            "minimum_gap_tau": 0.808430614102984,
+            "maximum_forced_number": 5.908929638793033e-12
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.2781298427067596e-14,
+            "minimum_gap_tau": 0.8091606505768447,
+            "maximum_forced_number": 2.001532312254395e-14
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.2013355940674586e-05,
+            "minimum_sampled_pole_gap_EB": 0.02496170826653249,
+            "stimulated_number_gain": 6.6837257842293845,
+            "log_number_envelope": -172.62310502185474
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.796880910155842,
+            "minimum_gap_tau": 1.1831154457035822,
+            "maximum_forced_number": 1.2730891109278823e-12
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.956783175962561e-14,
+            "minimum_gap_tau": 1.183380885057989,
+            "maximum_forced_number": 7.323588019661137e-15
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.292602493682312e-05,
+            "minimum_sampled_pole_gap_EB": 0.0362359126053782,
+            "stimulated_number_gain": 2.9107991935688893,
+            "log_number_envelope": -176.39604069984622
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 8.085699306471065,
+            "minimum_gap_tau": 1.3865788122686873,
+            "maximum_forced_number": 5.068877124329897e-13
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.4220957446069634e-14,
+            "minimum_gap_tau": 1.3867057351730936,
+            "maximum_forced_number": 3.6863874285618955e-15
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 8.01638843281527e-06,
+            "minimum_sampled_pole_gap_EB": 0.04235936262061571,
+            "stimulated_number_gain": 1.560910311846464,
+            "log_number_envelope": -177.74593449120516
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 5.130367250444312,
+            "minimum_gap_tau": 1.5092371449047222,
+            "maximum_forced_number": 2.603854833256545e-13
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.014685118537282e-14,
+            "minimum_gap_tau": 1.509308204340094,
+            "maximum_forced_number": 2.1544404926852757e-15
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 5.255135749633126e-06,
+            "minimum_sampled_pole_gap_EB": 0.04605088646176214,
+            "stimulated_number_gain": 0.9421955238834177,
+            "log_number_envelope": -178.36465204042088
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.4536839923630653,
+            "minimum_gap_tau": 1.5888357023700863,
+            "maximum_forced_number": 1.539456353099285e-13
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 7.340726892951146e-15,
+            "minimum_gap_tau": 1.58887975219853,
+            "maximum_forced_number": 1.3792666507526905e-15
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.611406727307045e-06,
+            "minimum_sampled_pole_gap_EB": 0.048446357091329384,
+            "stimulated_number_gain": 0.6149199846278735,
+            "log_number_envelope": -178.69192922340545
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      },
+      "virtual": {
+        "source": "passage.json",
+        "cases": [
+          {
+            "n": 4,
+            "min_bare_gap_EB": 0.02757201819114055,
+            "max_number_envelope": 3.415586849977491e-05,
+            "max_from_sources_containing_311": 5.151616520641478e-06
+          },
+          {
+            "n": 5,
+            "min_bare_gap_EB": 0.033250892998158074,
+            "max_number_envelope": 9.225308731189331e-06,
+            "max_from_sources_containing_311": 9.647164993351937e-07
+          },
+          {
+            "n": 6,
+            "min_bare_gap_EB": 0.027139781887046965,
+            "max_number_envelope": 3.9941654972388806e-06,
+            "max_from_sources_containing_311": 3.618462108908902e-07
+          },
+          {
+            "n": 7,
+            "min_bare_gap_EB": 0.023454974630811136,
+            "max_number_envelope": 2.1397764458053524e-06,
+            "max_from_sources_containing_311": 1.8055485803718123e-07
+          },
+          {
+            "n": 8,
+            "min_bare_gap_EB": 0.021063392998158077,
+            "max_number_envelope": 1.2966803708720523e-06,
+            "max_from_sources_containing_311": 1.0511578241266024e-07
+          },
+          {
+            "n": 9,
+            "min_bare_gap_EB": 0.019423732504330916,
+            "max_number_envelope": 8.5188797371121e-07,
+            "max_from_sources_containing_311": 6.7378076208054e-08
+          },
+          {
+            "n": 10,
+            "min_bare_gap_EB": 0.018250892998158075,
+            "max_number_envelope": 5.92655648925657e-07,
+            "max_from_sources_containing_311": 4.612520324004887e-08
+          }
+        ],
+        "interpretation": "Projection of the already eliminated Coulomb response on n>=4, l=1,3, m=1. Carrier magnitudes add for an envelope. The total includes static distortion, and the 311-source envelope is not a difference of species abundances."
+      },
+      "newton": {
+        "samples": [
+          {
+            "pump_population": [
+              0.010202051669411776,
+              0.007297948330588341
+            ],
+            "mass": 1.0314104146761576,
+            "newton_reduced": [
+              0.03237275572888026,
+              0.033970846385703746
+            ],
+            "newton_self_consistent": [
+              0.03237272037801642,
+              0.033970806923704355
+            ],
+            "difference": [
+              -3.5350863840377666e-08,
+              -3.9461999390422164e-08
+            ],
+            "equivalent_deficit_shift": [
+              -3.619928457254673e-12,
+              -4.04090873757923e-12
+            ],
+            "basis_difference": [
+              1.9406698470447736e-13,
+              -1.509903313490213e-14
+            ]
+          },
+          {
+            "pump_population": [
+              0.1460505679456397,
+              0.10394943205435922
+            ],
+            "mass": 1.0239774526371725,
+            "newton_reduced": [
+              0.018809678078185548,
+              0.02167700487258996
+            ],
+            "newton_self_consistent": [
+              0.018796670876587207,
+              0.021674770799372745
+            ],
+            "difference": [
+              -1.3007201598341095e-05,
+              -2.2340732172138056e-06
+            ],
+            "equivalent_deficit_shift": [
+              -1.3319374436701282e-09,
+              -2.287690974426937e-10
+            ],
+            "basis_difference": [
+              2.460254222569347e-13,
+              1.4921397450962104e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.29079320389161173,
+              0.20670679610838805
+            ],
+            "mass": 1.0160648163400843,
+            "newton_reduced": [
+              0.003872898443382306,
+              0.00912614524813608
+            ],
+            "newton_self_consistent": [
+              0.003818314331047734,
+              0.009120486515428627
+            ],
+            "difference": [
+              -5.458411233457208e-05,
+              -5.658732707452402e-06
+            ],
+            "equivalent_deficit_shift": [
+              -5.589413103060182e-09,
+              -5.79454229243126e-10
+            ],
+            "basis_difference": [
+              4.1966430330830917e-13,
+              7.616129948928574e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.43996748012585607,
+              0.31253251987412434
+            ],
+            "mass": 1.0079122670355822,
+            "newton_reduced": [
+              -0.011567490479872641,
+              -0.0037136295912533904
+            ],
+            "newton_self_consistent": [
+              -0.011693715436943641,
+              -0.0037249573003417247
+            ],
+            "difference": [
+              -0.000126224957071,
+              -1.1327709088334269e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.2925435604070402e-08,
+              -1.1599574106454292e-09
+            ],
+            "basis_difference": [
+              1.956657058599376e-12,
+              3.625100220006061e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5277096723229617,
+              0.3747903276770441
+            ],
+            "mass": 1.003116585844533,
+            "newton_reduced": [
+              -0.02064755622457021,
+              -0.01124977762555673
+            ],
+            "newton_self_consistent": [
+              -0.020829464770715234,
+              -0.011265490848254789
+            ],
+            "difference": [
+              -0.00018190854614502303,
+              -1.5713222698058443e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.862743512525036e-08,
+              -1.6090340042811847e-09
+            ],
+            "basis_difference": [
+              3.928413150333654e-12,
+              7.295941628626679e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5759090193942633,
+              0.40909098060573656
+            ],
+            "mass": 1.0004789414551196,
+            "newton_reduced": [
+              -0.02563914392748519,
+              -0.015391053460863046
+            ],
+            "newton_self_consistent": [
+              -0.02585593605363279,
+              -0.015409509659502607
+            ],
+            "difference": [
+              -0.00021679212614759968,
+              -1.8456198639561425e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.219951371751421e-08,
+              -1.88991474069109e-09
+            ],
+            "basis_difference": [
+              5.5853099922842375e-12,
+              1.0335288180840507e-11
+            ]
+          },
+          {
+            "pump_population": [
+              0.49582174065717627,
+              0.35215742699548264
+            ],
+            "mass": 1.0048596881681975,
+            "newton_reduced": [
+              -0.017347808727795875,
+              -0.008511636392209277
+            ],
+            "newton_self_consistent": [
+              -0.017508321000118787,
+              -0.008525665671955895
+            ],
+            "difference": [
+              -0.0001605122723229123,
+              -1.4029279746618703e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.643645668586622e-08,
+              -1.4365982460537554e-09
+            ],
+            "basis_difference": [
+              2.715605518233133e-12,
+              5.359712673680406e-12
+            ]
+          }
+        ],
+        "has_crossing": true,
+        "shifted_local_prediction": {
+          "pump_population": [
+            0.49430517236328314,
+            0.3510813141430594
+          ],
+          "tau": 1457497893.9984539,
+          "T": 29901.541653650336,
+          "slope": -1.1184403835855808e-09,
+          "eta": -2.436010790336901e-06,
+          "kappa": -0.05668517425161853,
+          "chirp": 0.06474283664089428,
+          "prediction": 0.008035706343948783,
+          "prediction_start_minus40": 0.008035707223492974,
+          "other_mode_gap": 0.008949913869014442
+        },
+        "interpretation": "Newtonian detuning test at matched occupations and hole mass. The instantaneous 211 profiles and their density response are solved without expanding in cloud mass. The reference Hessian retains its ordinary virtual terms. Spin, relativistic interactions and dissipation are excluded on both sides."
+      }
+    },
+    "alpha09": {
+      "trace": "alpha09.json.gz",
+      "sha256": "b92bf1ac8406353a094c0907b4e00a03f7001cab099b2ad71d193d258d23bc11",
+      "formation_trace": "alpha09_formation.json.gz",
+      "formation_sha256": "3861825fb93a6a1aea44853dca3bdece29a9470788d6d1bc09bacbccf699c3ad",
+      "fraction": 0.032,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.6613087759574515,
+      "conversion": true,
+      "control_clock": false,
+      "clock_width": 34757.73685636055,
+      "absolute_start": 813449528.2368737,
+      "elapsed_in_clock_units": 59.99999999999775,
+      "initial_net": 1.3745999290438876e-05,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 1,
+        "alpha": 0.09,
+        "deficit": 0.00029574600728479874,
+        "seed_ratio": 1.0,
+        "pump_population": [
+          0.5712238236421281,
+          0.3732502759904802
+        ],
+        "tau": 814839837.7111281,
+        "T": 34757.73685636055,
+        "slope": -8.277458615757265e-10,
+        "eta": -3.619219585448263e-06,
+        "kappa": -0.05787446116721292,
+        "chirp": 0.02787511180015736,
+        "prediction": 0.011023191935121218,
+        "prediction_start_minus40": 0.011023215952950072,
+        "other_mode_gap": 0.009936710524280145
+      },
+      "measured": {
+        "net": 0.011193311231190254,
+        "max_abs_net": 0.016321501117814913,
+        "bound_fraction": 0.4069339179891996,
+        "quadrupole_squared": 0.0025628905382189533,
+        "maximum_radial": 0.008033035707819651
+      },
+      "crossings": [
+        {
+          "tau": 814839837.7111281,
+          "N": 0.9444740996326083,
+          "branch": 0
+        }
+      ],
+      "slow_max_sampled_abs_net": 1.3745999290438876e-05,
+      "number_balance_error_slow": 5.194037644429272e-09,
+      "max_slow_count_discrepancy": 2.043667290951845e-09,
+      "slow_final_shell_count": 1.3744733554422877e-05,
+      "number_balance_error_full": 4.612976667317525e-13,
+      "max_angular_seeded": 3.216731245653746e-26,
+      "log_angular_pump_probe_at_end": -143.4195328623612,
+      "max_isolated_mobility_error": 0.00012583771929253196,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.00030128815889972154,
+        "0.5": 0.00029930100994607074,
+        "0.75": 0.00029730179625458525,
+        "0.9": 0.0002961017404914127,
+        "0.95": 0.0002957018108723867,
+        "0.985": 0.0002954218897623755
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 7.205027188740133e-07,
+        "transition_311_to_211": 2.0375428079522542e-07
+      },
+      "spectators": {
+        "order": 40,
+        "max_n": 8,
+        "energy_nodes": 9,
+        "end_tau": 815534992.4482553,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 0.00019333139499251237
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 25.381353769024052,
+            "minimum_gap_tau": 0.808679658619158,
+            "maximum_forced_number": 1.2942790228168131e-11
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 5.71211383763181e-14,
+            "minimum_gap_tau": 0.8099244982550573,
+            "maximum_forced_number": 4.375826420447584e-14
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.493127216129805e-05,
+            "minimum_sampled_pole_gap_EB": 0.025424986075272313,
+            "stimulated_number_gain": 10.193297582487197,
+            "log_number_envelope": -169.11352030568068
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.305860779323655,
+            "minimum_gap_tau": 1.1835877723310206,
+            "maximum_forced_number": 2.7881091535099118e-12
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 4.906196031569949e-14,
+            "minimum_gap_tau": 1.1841102549292277,
+            "maximum_forced_number": 1.6021836107584596e-14
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.0511077327850158e-05,
+            "minimum_sampled_pole_gap_EB": 0.03670549816338824,
+            "stimulated_number_gain": 4.436560092554149,
+            "log_number_envelope": -174.87027221580857
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 7.7977786511245295,
+            "minimum_gap_tau": 1.3871506773602778,
+            "maximum_forced_number": 1.1100876456320027e-12
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 3.565514691718469e-14,
+            "minimum_gap_tau": 1.387424822630853,
+            "maximum_forced_number": 8.066362424674836e-15
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.2720368775781874e-05,
+            "minimum_sampled_pole_gap_EB": 0.04283217103938554,
+            "stimulated_number_gain": 2.378760435338004,
+            "log_number_envelope": -176.92807966373329
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 4.947621917186687,
+            "minimum_gap_tau": 1.5098582769170772,
+            "maximum_forced_number": 5.702517918679502e-13
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.5440133112492425e-14,
+            "minimum_gap_tau": 1.5100215559610841,
+            "maximum_forced_number": 4.714690745486481e-15
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 8.338796235010953e-06,
+            "minimum_sampled_pole_gap_EB": 0.04652545085591496,
+            "stimulated_number_gain": 1.4358200563491847,
+            "log_number_envelope": -177.87102442429463
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.330636465040286,
+            "minimum_gap_tau": 1.5894830138720537,
+            "maximum_forced_number": 3.371500439888652e-13
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.8404486808158067e-14,
+            "minimum_gap_tau": 1.5895886508077648,
+            "maximum_forced_number": 3.018500638408922e-15
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 5.730530581930573e-06,
+            "minimum_sampled_pole_gap_EB": 0.04892193859091766,
+            "stimulated_number_gain": 0.9370809954037519,
+            "log_number_envelope": -178.36976609350572
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      },
+      "virtual": {
+        "source": "passage.json",
+        "cases": [
+          {
+            "n": 4,
+            "min_bare_gap_EB": 0.027820233964653943,
+            "max_number_envelope": 5.076990709209997e-05,
+            "max_from_sources_containing_311": 8.624056636632796e-06
+          },
+          {
+            "n": 5,
+            "min_bare_gap_EB": 0.03295023813311675,
+            "max_number_envelope": 1.3573816865060943e-05,
+            "max_from_sources_containing_311": 1.626653415747515e-06
+          },
+          {
+            "n": 6,
+            "min_bare_gap_EB": 0.02683912702200563,
+            "max_number_envelope": 5.857120238034049e-06,
+            "max_from_sources_containing_311": 6.122701085459254e-07
+          },
+          {
+            "n": 7,
+            "min_bare_gap_EB": 0.023154319765769805,
+            "max_number_envelope": 3.133417360574917e-06,
+            "max_from_sources_containing_311": 3.0623672820083353e-07
+          },
+          {
+            "n": 8,
+            "min_bare_gap_EB": 0.020762738133116743,
+            "max_number_envelope": 1.8976013659263318e-06,
+            "max_from_sources_containing_311": 1.7860244808055263e-07
+          },
+          {
+            "n": 9,
+            "min_bare_gap_EB": 0.019123077639289582,
+            "max_number_envelope": 1.2463055485533044e-06,
+            "max_from_sources_containing_311": 1.1464133626337828e-07
+          },
+          {
+            "n": 10,
+            "min_bare_gap_EB": 0.017950238133116744,
+            "max_number_envelope": 8.669340450548172e-07,
+            "max_from_sources_containing_311": 7.856749506789935e-08
+          }
+        ],
+        "interpretation": "Projection of the already eliminated Coulomb response on n>=4, l=1,3, m=1. Carrier magnitudes add for an envelope. The total includes static distortion, and the 311-source envelope is not a difference of species abundances."
+      },
+      "newton": {
+        "samples": [
+          {
+            "pump_population": [
+              0.010547531090282251,
+              0.006952468909717532
+            ],
+            "mass": 1.0314024967668503,
+            "newton_reduced": [
+              0.03345983160677523,
+              0.03547792374894056
+            ],
+            "newton_self_consistent": [
+              0.03345979488339923,
+              0.035477878155731
+            ],
+            "difference": [
+              -3.672337599985864e-08,
+              -4.559320955499491e-08
+            ],
+            "equivalent_deficit_shift": [
+              -4.75934952958168e-12,
+              -5.90887995832734e-12
+            ],
+            "basis_difference": [
+              1.8074430840897548e-13,
+              -1.5987211554602254e-14
+            ]
+          },
+          {
+            "pump_population": [
+              0.151054121206815,
+              0.09894587879318625
+            ],
+            "mass": 1.0239713743245633,
+            "newton_reduced": [
+              0.020043976534456377,
+              0.023034842731698046
+            ],
+            "newton_self_consistent": [
+              0.020030507519246843,
+              0.023031538913448113
+            ],
+            "difference": [
+              -1.3469015209533614e-05,
+              -3.3038182499327273e-06
+            ],
+            "equivalent_deficit_shift": [
+              -1.7455843711555563e-09,
+              -4.281748451912814e-10
+            ],
+            "basis_difference": [
+              -1.5187850976872141e-13,
+              -1.1102230246251565e-14
+            ]
+          },
+          {
+            "pump_population": [
+              0.30078153211804887,
+              0.1967184678819533
+            ],
+            "mass": 1.016060661555746,
+            "newton_reduced": [
+              0.005175290546968804,
+              0.010416342005203747
+            ],
+            "newton_self_consistent": [
+              0.005117072106805676,
+              0.010408252355431635
+            ],
+            "difference": [
+              -5.8218440163128674e-05,
+              -8.08964977211217e-06
+            ],
+            "equivalent_deficit_shift": [
+              -7.545109845141475e-09,
+              -1.0484186104657372e-09
+            ],
+            "basis_difference": [
+              3.099742684753437e-13,
+              6.625811010962934e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.455095126820011,
+              0.29740487317998415
+            ],
+            "mass": 1.0079100573011335,
+            "newton_reduced": [
+              -0.010236609165516759,
+              -0.002448648462401187
+            ],
+            "newton_self_consistent": [
+              -0.010372232757444255,
+              -0.0024644540616534094
+            ],
+            "difference": [
+              -0.00013562359192749625,
+              -1.580559925222231e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.7576817513803513e-08,
+              -2.048405663088011e-09
+            ],
+            "basis_difference": [
+              1.7768009286101005e-12,
+              3.431477324511434e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5458489913628388,
+              0.35665100863716354
+            ],
+            "mass": 1.003115503124865,
+            "newton_reduced": [
+              -0.019305720407623364,
+              -0.00999249308098614
+            ],
+            "newton_self_consistent": [
+              -0.019501531269844552,
+              -0.01001426414428419
+            ],
+            "difference": [
+              -0.00019581086222118793,
+              -2.177106329805112e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.5377087743865953e-08,
+              -2.8215298034274243e-09
+            ],
+            "basis_difference": [
+              3.781863711083133e-12,
+              7.1245231936245546e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5956705470008467,
+              0.38932945299915356
+            ],
+            "mass": 1.0004784735965306,
+            "newton_reduced": [
+              -0.02429215347593078,
+              -0.014136712751343702
+            ],
+            "newton_self_consistent": [
+              -0.02452567346088097,
+              -0.014162217195894833
+            ],
+            "difference": [
+              -0.00023351998495018886,
+              -2.5504444551131128e-05
+            ],
+            "equivalent_deficit_shift": [
+              -3.026419004954447e-08,
+              -3.305376013826594e-09
+            ],
+            "basis_difference": [
+              5.440536909873117e-12,
+              1.014610617744438e-11
+            ]
+          },
+          {
+            "pump_population": [
+              0.5712238236421281,
+              0.3732502759904802
+            ],
+            "mass": 1.0017738452638028,
+            "newton_reduced": [
+              -0.021842858551128646,
+              -0.01210139388952038
+            ],
+            "newton_self_consistent": [
+              -0.022057447197040503,
+              -0.012125024279032282
+            ],
+            "difference": [
+              -0.00021458864591185692,
+              -2.3630389511902078e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.7810688510176656e-08,
+              -3.062498480742509e-09
+            ],
+            "basis_difference": [
+              4.68025618260981e-12,
+              8.677503160470224e-12
+            ]
+          }
+        ],
+        "has_crossing": true,
+        "shifted_local_prediction": {
+          "pump_population": [
+            0.5691382149504179,
+            0.37188431824503854
+          ],
+          "tau": 814589587.3156931,
+          "T": 33692.12012707573,
+          "slope": -8.80933892450471e-10,
+          "eta": -3.6014068540318154e-06,
+          "kappa": -0.0579093659196994,
+          "chirp": 0.02985006962071356,
+          "prediction": 0.010939162439145212,
+          "prediction_start_minus40": 0.010939048155696417,
+          "other_mode_gap": 0.009900824436660242
+        },
+        "interpretation": "Newtonian detuning test at matched occupations and hole mass. The instantaneous 211 profiles and their density response are solved without expanding in cloud mass. The reference Hessian retains its ordinary virtual terms. Spin, relativistic interactions and dissipation are excluded on both sides."
+      },
+      "spectators_refined": {
+        "order": 56,
+        "max_n": 12,
+        "energy_nodes": 17,
+        "end_tau": 815534992.4482553,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 0.00019333139498788242
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 25.381353769024052,
+            "minimum_gap_tau": 0.808679658619158,
+            "maximum_forced_number": 1.2942790228168147e-11
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 5.71211383763181e-14,
+            "minimum_gap_tau": 0.8099244982550573,
+            "maximum_forced_number": 4.375826420447584e-14
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.493127216129805e-05,
+            "minimum_sampled_pole_gap_EB": 0.025424986075272313,
+            "stimulated_number_gain": 10.193297582273473,
+            "log_number_envelope": -169.1135203058944
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.305860779323655,
+            "minimum_gap_tau": 1.1835877723310206,
+            "maximum_forced_number": 2.7881091535099186e-12
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 4.906196031569949e-14,
+            "minimum_gap_tau": 1.1841102549292277,
+            "maximum_forced_number": 1.6021836107584603e-14
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.0511077327850158e-05,
+            "minimum_sampled_pole_gap_EB": 0.03670549816338824,
+            "stimulated_number_gain": 4.436560092462172,
+            "log_number_envelope": -174.87027221590054
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 7.7977786511245295,
+            "minimum_gap_tau": 1.3871506773602773,
+            "maximum_forced_number": 1.1100876456320053e-12
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 3.565514691718469e-14,
+            "minimum_gap_tau": 1.387424822630853,
+            "maximum_forced_number": 8.066362424674841e-15
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.2720368775781874e-05,
+            "minimum_sampled_pole_gap_EB": 0.04283217103938554,
+            "stimulated_number_gain": 2.3787604352920444,
+            "log_number_envelope": -176.92807966377924
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 4.947621917186687,
+            "minimum_gap_tau": 1.5098582769170772,
+            "maximum_forced_number": 5.70251791867951e-13
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.5440133112492425e-14,
+            "minimum_gap_tau": 1.5100215559610841,
+            "maximum_forced_number": 4.714690745486485e-15
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 8.338796235010953e-06,
+            "minimum_sampled_pole_gap_EB": 0.04652545085591496,
+            "stimulated_number_gain": 1.4358200563222365,
+            "log_number_envelope": -177.87102442432158
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.330636465040286,
+            "minimum_gap_tau": 1.5894830138720537,
+            "maximum_forced_number": 3.37150043988866e-13
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.8404486808158067e-14,
+            "minimum_gap_tau": 1.5895886508077648,
+            "maximum_forced_number": 3.018500638408925e-15
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 5.730530581930573e-06,
+            "minimum_sampled_pole_gap_EB": 0.04892193859091766,
+            "stimulated_number_gain": 0.937080995385301,
+            "log_number_envelope": -178.36976609352416
+          },
+          {
+            "state": [
+              9,
+              1,
+              1
+            ],
+            "isolated_number_gain": 2.346972462557806,
+            "minimum_gap_tau": 1.6440637529435036,
+            "maximum_forced_number": 2.1798984582252016e-13
+          },
+          {
+            "state": [
+              9,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.3602027039623266e-14,
+            "minimum_gap_tau": 1.6441362362765068,
+            "maximum_forced_number": 2.057657622213689e-15
+          },
+          {
+            "state": [
+              9,
+              2,
+              2
+            ],
+            "isolated_number_gain": 4.094624397310329e-06,
+            "minimum_sampled_pole_gap_EB": 0.050564590555820424,
+            "stimulated_number_gain": 0.6468522348555535,
+            "log_number_envelope": -178.6599964899601
+          },
+          {
+            "state": [
+              10,
+              1,
+              1
+            ],
+            "isolated_number_gain": 1.7149892938489526,
+            "minimum_gap_tau": 1.6830991514904536,
+            "maximum_forced_number": 1.4998802188678454e-13
+          },
+          {
+            "state": [
+              10,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.0275819581249593e-14,
+            "minimum_gap_tau": 1.6831511337740146,
+            "maximum_forced_number": 1.4691882828699817e-15
+          },
+          {
+            "state": [
+              10,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.0215925898929838e-06,
+            "minimum_sampled_pole_gap_EB": 0.05173933315669997,
+            "stimulated_number_gain": 0.4658938732290457,
+            "log_number_envelope": -178.8409559246184
+          },
+          {
+            "state": [
+              11,
+              1,
+              1
+            ],
+            "isolated_number_gain": 1.2907461319486573,
+            "minimum_gap_tau": 1.7119771908861268,
+            "maximum_forced_number": 1.0804511926297176e-13
+          },
+          {
+            "state": [
+              11,
+              3,
+              1
+            ],
+            "isolated_number_gain": 7.923487719850616e-15,
+            "minimum_gap_tau": 1.7120157818070345,
+            "maximum_forced_number": 1.0872996663064497e-15
+          },
+          {
+            "state": [
+              11,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.2905866338613163e-06,
+            "minimum_sampled_pole_gap_EB": 0.052608355460211406,
+            "stimulated_number_gain": 0.34697344299740407,
+            "log_number_envelope": -178.95987708585602
+          },
+          {
+            "state": [
+              12,
+              1,
+              1
+            ],
+            "isolated_number_gain": 0.9955208977744863,
+            "minimum_gap_tau": 1.733938835944796,
+            "maximum_forced_number": 8.063207049330146e-14
+          },
+          {
+            "state": [
+              12,
+              3,
+              1
+            ],
+            "isolated_number_gain": 6.223426995143586e-15,
+            "minimum_gap_tau": 1.7339682943599322,
+            "maximum_forced_number": 8.280770701205916e-16
+          },
+          {
+            "state": [
+              12,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.7763271290467641e-06,
+            "minimum_sampled_pole_gap_EB": 0.05326921476304526,
+            "stimulated_number_gain": 0.26550286982321136,
+            "log_number_envelope": -179.04134817328972
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      }
+    },
+    "unequal": {
+      "trace": "unequal.json.gz",
+      "sha256": "84227a305d835b4c150a5ac2ab255f95f900f3850a6f4d4cefd4a53808654904",
+      "formation_trace": "unequal_formation.json.gz",
+      "formation_sha256": "1bda2aec02fcb9cd5b5bcefa7c34fca4e39f870ce2798d2cc999f685c0095f19",
+      "fraction": 0.032,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.6685802793289066,
+      "conversion": true,
+      "control_clock": false,
+      "clock_width": 29652.232351607447,
+      "absolute_start": 1451194818.046962,
+      "elapsed_in_clock_units": 60.00000000000329,
+      "initial_net": 3.875370001244546e-06,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 1,
+        "alpha": 0.08,
+        "deficit": 0.00023367585760774223,
+        "seed_ratio": 3.0,
+        "pump_population": [
+          0.26838024731960547,
+          0.5725175788644574
+        ],
+        "tau": 1452380907.3410263,
+        "T": 29652.232351607447,
+        "slope": -1.1373266374077377e-09,
+        "eta": -2.0637983985926698e-06,
+        "kappa": -0.05606446143952538,
+        "chirp": 0.08273092835962127,
+        "prediction": 0.007045869142755919,
+        "prediction_start_minus40": 0.007045899685247415,
+        "other_mode_gap": 0.0097135483136136
+      },
+      "measured": {
+        "net": 0.0070201994676095,
+        "max_abs_net": 0.010203630585939864,
+        "bound_fraction": 0.6891575239807611,
+        "quadrupole_squared": 0.0020445685431816755,
+        "maximum_radial": 0.005043482543351
+      },
+      "crossings": [
+        {
+          "tau": 1452380907.3410263,
+          "N": 0.840897826184063,
+          "branch": 0
+        }
+      ],
+      "slow_max_sampled_abs_net": 3.875370001244546e-06,
+      "number_balance_error_slow": 6.1457728905978115e-09,
+      "max_slow_count_discrepancy": 4.1806303974212256e-09,
+      "slow_final_shell_count": 3.876448074874913e-06,
+      "number_balance_error_full": 1.2676526495170037e-12,
+      "max_angular_seeded": 1.7782420507198494e-28,
+      "log_angular_pump_probe_at_end": -156.25512162152324,
+      "max_isolated_mobility_error": 0.00011335688963165502,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.00023740199819488912,
+        "0.5": 0.00023582639426588368,
+        "0.75": 0.0002342490740302161,
+        "0.9": 0.00023330327863854756,
+        "0.95": 0.0002329881657532923,
+        "0.985": 0.0002327676327002758
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 1.9097697740445156e-07,
+        "transition_311_to_211": 6.084465613791638e-08
+      },
+      "spectators": {
+        "order": 40,
+        "max_n": 8,
+        "energy_nodes": 9,
+        "end_tau": 1452973951.9880586,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 0.0002290418074414255
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 26.227019155221363,
+            "minimum_gap_tau": 0.8082098975499364,
+            "maximum_forced_number": 2.822670389526066e-12
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.2703067609073434e-14,
+            "minimum_gap_tau": 0.809567192481518,
+            "maximum_forced_number": 9.546418970782443e-15
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.1937627133973838e-05,
+            "minimum_sampled_pole_gap_EB": 0.024961708266532517,
+            "stimulated_number_gain": 6.432457383061943,
+            "log_number_envelope": -172.87437349875097
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.749700734501676,
+            "minimum_gap_tau": 1.1832786775744004,
+            "maximum_forced_number": 6.076495071556552e-13
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.9500636389460204e-14,
+            "minimum_gap_tau": 1.1838210220901746,
+            "maximum_forced_number": 3.4939371240981473e-15
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.2881557748855889e-05,
+            "minimum_sampled_pole_gap_EB": 0.0362359126053782,
+            "stimulated_number_gain": 2.801120203762757,
+            "log_number_envelope": -176.50571973411954
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 8.05804928917367,
+            "minimum_gap_tau": 1.386891217411642,
+            "maximum_forced_number": 2.4189687754134883e-13
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.4172123256363598e-14,
+            "minimum_gap_tau": 1.387166761206564,
+            "maximum_forced_number": 1.7588403797228563e-15
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 7.988811031997053e-06,
+            "minimum_sampled_pole_gap_EB": 0.04235936262061571,
+            "stimulated_number_gain": 1.5020502534874223,
+            "log_number_envelope": -177.8047945771416
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 5.1128233649988495,
+            "minimum_gap_tau": 1.5096205467515322,
+            "maximum_forced_number": 1.2425398278271166e-13
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.0112007383299965e-14,
+            "minimum_gap_tau": 1.5097811874408062,
+            "maximum_forced_number": 1.0279607322266196e-15
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 5.237057413436778e-06,
+            "minimum_sampled_pole_gap_EB": 0.04605088646176217,
+            "stimulated_number_gain": 0.90665311640255,
+            "log_number_envelope": -178.4001944659801
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.4418737283407177,
+            "minimum_gap_tau": 1.5892574661450642,
+            "maximum_forced_number": 7.346001546234786e-14
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 7.315519221579668e-15,
+            "minimum_gap_tau": 1.589359882226952,
+            "maximum_forced_number": 6.581122567830101e-16
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.5989830293677566e-06,
+            "minimum_sampled_pole_gap_EB": 0.048446357091329384,
+            "stimulated_number_gain": 0.591718234415613,
+            "log_number_envelope": -178.7151309860414
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      }
+    },
+    "outside": {
+      "trace": "outside.json.gz",
+      "sha256": "fae53704d035b7e083f6b776e31835822d1a1b66a701d647636db70f60bdbf9f",
+      "formation_trace": "outside_formation.json.gz",
+      "formation_sha256": "0fc3167005349a8a8fee676a0959a935423e1867ebd5470e5b5497d0d39b6ff0",
+      "fraction": 0.032,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.6685802379691203,
+      "conversion": true,
+      "control_clock": true,
+      "clock_width": 32000.0,
+      "absolute_start": 1477570428.8087852,
+      "elapsed_in_clock_units": 8.0,
+      "initial_net": 1.8729167795532778e-07,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 0,
+        "alpha": 0.08,
+        "deficit": 0.00023167585760774223,
+        "seed_ratio": 1.0,
+        "minimum_frequency_abs": [
+          0.010795813638277649,
+          0.02123973598816184
+        ]
+      },
+      "measured": {
+        "net": 1.8795162339680232e-07,
+        "max_abs_net": 1.8824805310011198e-07,
+        "bound_fraction": 0.4160467862464972,
+        "quadrupole_squared": 7.120681899246646e-08,
+        "maximum_radial": 9.900303290618743e-08
+      },
+      "crossings": [],
+      "slow_max_sampled_abs_net": 1.8729167795532778e-07,
+      "number_balance_error_slow": 6.058733514890946e-09,
+      "max_slow_count_discrepancy": 2.5180102447563968e-09,
+      "slow_final_shell_count": 1.8918624939949982e-07,
+      "number_balance_error_full": 2.3780977187470853e-13,
+      "max_angular_seeded": 1.9565829288704178e-30,
+      "log_angular_pump_probe_at_end": -103.32127046435535,
+      "max_isolated_mobility_error": 0.00011404359992339685,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.0002374354456961318,
+        "0.5": 0.0002358657441091756,
+        "0.75": 0.00023429148502984062,
+        "0.9": 0.00023334742163766875,
+        "0.95": 0.00023303290218930348,
+        "0.985": 0.00023281279100215507
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 5.811453798820173e-07,
+        "transition_311_to_211": 3.416126117607399e-11
+      },
+      "spectators": {
+        "order": 40,
+        "max_n": 8,
+        "energy_nodes": 9,
+        "end_tau": 1477826428.8087852,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 0.0003161559517174064
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 26.335900443326477,
+            "minimum_gap_tau": 0.8190596143551265,
+            "maximum_forced_number": 8.603586140370185e-12
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.281144759940305e-14,
+            "minimum_gap_tau": 0.8193184356798484,
+            "maximum_forced_number": 2.9177734149087554e-14
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.2061110131473115e-05,
+            "minimum_sampled_pole_gap_EB": 0.02554765024599316,
+            "stimulated_number_gain": 21.805640575208123,
+            "log_number_envelope": -157.5011901831218
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.80677178377517,
+            "minimum_gap_tau": 1.1934235777925282,
+            "maximum_forced_number": 1.869991722999349e-12
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.959370054564079e-14,
+            "minimum_gap_tau": 1.193431479413819,
+            "maximum_forced_number": 1.0762241140214928e-14
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.2954064520715002e-05,
+            "minimum_sampled_pole_gap_EB": 0.03682192237490435,
+            "stimulated_number_gain": 9.494849284227426,
+            "log_number_envelope": -169.8119905811481
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 8.091492515776427,
+            "minimum_gap_tau": 1.396726303342691,
+            "maximum_forced_number": 7.466102111828441e-13
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.42397467241055e-14,
+            "minimum_gap_tau": 1.396700175848812,
+            "maximum_forced_number": 5.431100050616444e-15
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 8.033777456233134e-06,
+            "minimum_sampled_pole_gap_EB": 0.04294540920636021,
+            "stimulated_number_gain": 5.091974431699383,
+            "log_number_envelope": -174.21487035396322
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 5.134041749099793,
+            "minimum_gap_tau": 1.5192960693398496,
+            "maximum_forced_number": 3.8402761948967856e-13
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.0160252903172088e-14,
+            "minimum_gap_tau": 1.5192694131941031,
+            "maximum_forced_number": 3.177937060891527e-15
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 5.266534946875044e-06,
+            "minimum_sampled_pole_gap_EB": 0.04663695523931692,
+            "stimulated_number_gain": 3.073910522994856,
+            "log_number_envelope": -176.23293702991026
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.456157046385856,
+            "minimum_gap_tau": 1.5988416659080817,
+            "maximum_forced_number": 2.2721129625127105e-13
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 7.350420145169596e-15,
+            "minimum_gap_tau": 1.598819719122249,
+            "maximum_forced_number": 2.035896864513936e-15
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.61924035210774e-06,
+            "minimum_sampled_pole_gap_EB": 0.04903244026755409,
+            "stimulated_number_gain": 2.006340738893219,
+            "log_number_envelope": -177.3005084613065
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      }
+    },
+    "outside_high": {
+      "trace": "outside_high.json.gz",
+      "sha256": "a3acf238d932d629095f79ffc110ba9b5d89d6850a74e3bd508321f37d6f05a1",
+      "formation_trace": "outside_high_formation.json.gz",
+      "formation_sha256": "6eb8bce17a1e2c824a9715a3eaa95ba8e14b22934fbd15c91f1536c887062886",
+      "fraction": 0.032,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.6685804861279011,
+      "conversion": true,
+      "control_clock": true,
+      "clock_width": 32000.0,
+      "absolute_start": 1475965323.7790825,
+      "elapsed_in_clock_units": 60.0,
+      "initial_net": 2.088025535558177e-09,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 0,
+        "alpha": 0.08,
+        "deficit": 0.00024367585760774223,
+        "seed_ratio": 1.0,
+        "minimum_frequency_abs": [
+          0.045957536135235566,
+          0.044246415647202574
+        ]
+      },
+      "measured": {
+        "net": 2.1046111085582254e-09,
+        "max_abs_net": 2.1052793715105855e-09,
+        "bound_fraction": 0.4117777093385935,
+        "quadrupole_squared": 6.713222576122992e-10,
+        "maximum_radial": 1.8524207436512644e-09
+      },
+      "crossings": [],
+      "slow_max_sampled_abs_net": 5.176986572220464e-09,
+      "number_balance_error_slow": 6.328045532022486e-09,
+      "max_slow_count_discrepancy": 2.5985726348487508e-09,
+      "slow_final_shell_count": 3.0549456351014216e-09,
+      "number_balance_error_full": 2.6056934387952424e-13,
+      "max_angular_seeded": 4.222871471485823e-28,
+      "log_angular_pump_probe_at_end": -94.82891519609727,
+      "max_isolated_mobility_error": 0.00011335688963165502,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.000237459020776166,
+        "0.5": 0.00023588480063376247,
+        "0.75": 0.00023430151347000072,
+        "0.9": 0.00023335013258168845,
+        "0.95": 0.00023303286640260479,
+        "0.985": 0.000232810741689136
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 5.810966195493957e-07,
+        "transition_311_to_211": 7.180987731934433e-13
+      },
+      "spectators": {
+        "order": 40,
+        "max_n": 8,
+        "energy_nodes": 9,
+        "end_tau": 1477885323.7790825,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 0.0003161809888310884
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 26.336975057769074,
+            "minimum_gap_tau": 0.7020710678437011,
+            "maximum_forced_number": 1.1759285167871547e-11
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.281232038521403e-14,
+            "minimum_gap_tau": 0.702315271877765,
+            "maximum_forced_number": 3.987247663169577e-14
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.2061995177282576e-05,
+            "minimum_sampled_pole_gap_EB": 0.022031997223531483,
+            "stimulated_number_gain": 21.80591092171604,
+            "log_number_envelope": -157.50091983572884
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.807335161621882,
+            "minimum_gap_tau": 1.0764125103174094,
+            "maximum_forced_number": 2.3083736573002218e-12
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.9594450226694847e-14,
+            "minimum_gap_tau": 1.0764140245810558,
+            "maximum_forced_number": 1.3283749658495229e-14
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.2954584211308312e-05,
+            "minimum_sampled_pole_gap_EB": 0.03330586261627881,
+            "stimulated_number_gain": 9.494550716841454,
+            "log_number_envelope": -169.81228914801437
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 8.091822686033838,
+            "minimum_gap_tau": 1.2797044251268643,
+            "maximum_forced_number": 8.931677584479549e-13
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.4240291559599463e-14,
+            "minimum_gap_tau": 1.2796748888982834,
+            "maximum_forced_number": 6.496467021105677e-15
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 8.034099755131736e-06,
+            "minimum_sampled_pole_gap_EB": 0.03942912855259274,
+            "stimulated_number_gain": 5.091758880743093,
+            "log_number_envelope": -174.2150859045972
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 5.134251242201683,
+            "minimum_gap_tau": 1.4022681215857828,
+            "maximum_forced_number": 4.5271167949572754e-13
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.0160641652355953e-14,
+            "minimum_gap_tau": 1.4022394179906232,
+            "maximum_forced_number": 3.745875130064724e-15
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 5.266746229668246e-06,
+            "minimum_sampled_pole_gap_EB": 0.043120541436007784,
+            "stimulated_number_gain": 3.073766475303964,
+            "log_number_envelope": -176.23308107738987
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.456298074098224,
+            "minimum_gap_tau": 1.4818099602761745,
+            "maximum_forced_number": 2.6563959095905196e-13
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 7.350701385974853e-15,
+            "minimum_gap_tau": 1.4817866825350945,
+            "maximum_forced_number": 2.379942195697757e-15
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 3.6193855487831515e-06,
+            "minimum_sampled_pole_gap_EB": 0.045515940073319786,
+            "stimulated_number_gain": 2.0062419636718833,
+            "log_number_envelope": -177.30060723638263
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      }
+    },
+    "half_cloud": {
+      "trace": "half_cloud.json.gz",
+      "sha256": "31058817808fecffb3823357f45cdce7767f86d55c66f40725e831eaab76d736",
+      "formation_trace": "half_cloud_formation.json.gz",
+      "formation_sha256": "9e707c0e695ba3a41a787e860c1588f0f2a8ea118b0bf1db060237a5a47e1eaf",
+      "fraction": 0.016,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.49602759981597966,
+      "conversion": true,
+      "control_clock": false,
+      "clock_width": 30862.64368862475,
+      "absolute_start": 1368352442.6137671,
+      "elapsed_in_clock_units": 59.99999999999681,
+      "initial_net": 6.747185091692195e-06,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 1,
+        "alpha": 0.08,
+        "deficit": 0.00022896895802080686,
+        "seed_ratio": 1.0,
+        "pump_population": [
+          0.4936308866844177,
+          0.3620303271326563
+        ],
+        "tau": 1369586948.3613122,
+        "T": 30862.64368862475,
+        "slope": -1.049865707243216e-09,
+        "eta": -2.614036380336238e-06,
+        "kappa": -0.06236062905433279,
+        "chirp": 0.05190892958194545,
+        "prediction": 0.008075456367986514,
+        "prediction_start_minus40": 0.008075445982439875,
+        "other_mode_gap": 0.009171084800234292
+      },
+      "measured": {
+        "net": 0.008077808846898932,
+        "max_abs_net": 0.011890204785708708,
+        "bound_fraction": 0.4324733104697038,
+        "quadrupole_squared": 0.0026506736840560953,
+        "maximum_radial": 0.005912303128910836
+      },
+      "crossings": [
+        {
+          "tau": 1369586948.3613122,
+          "N": 0.855661213817074,
+          "branch": 0
+        }
+      ],
+      "slow_max_sampled_abs_net": 6.747185091692195e-06,
+      "number_balance_error_slow": 5.704974714859645e-09,
+      "max_slow_count_discrepancy": 2.406950389000073e-09,
+      "slow_final_shell_count": 6.746835022662875e-06,
+      "number_balance_error_full": 3.647082635893639e-13,
+      "max_angular_seeded": 1.20108783944376e-29,
+      "log_angular_pump_probe_at_end": -169.13396921000253,
+      "max_isolated_mobility_error": 0.00011335688963165502,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.00023083177878229497,
+        "0.5": 0.0002300692610476056,
+        "0.75": 0.00022929662522301248,
+        "0.9": 0.00022883134829476006,
+        "0.95": 0.0002286761062418673,
+        "0.985": 0.00022856739617429137
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 1.881066180315535e-07,
+        "transition_311_to_211": 7.979404419389487e-08
+      },
+      "spectators": {
+        "order": 40,
+        "max_n": 8,
+        "energy_nodes": 9,
+        "end_tau": 1370204201.2350845,
+        "cases": [
+          {
+            "state": [
+              1,
+              0,
+              0
+            ],
+            "isolated_number_gain": 0.0,
+            "maximum_gain_over_absorption": 5.8457657322043705e-05
+          },
+          {
+            "state": [
+              4,
+              1,
+              1
+            ],
+            "isolated_number_gain": 24.98017490063244,
+            "minimum_gap_tau": 1.5719894112137751,
+            "maximum_forced_number": 1.5689049235153751e-12
+          },
+          {
+            "state": [
+              4,
+              3,
+              1
+            ],
+            "isolated_number_gain": 3.281370372102614e-14,
+            "minimum_gap_tau": 1.5762403383883692,
+            "maximum_forced_number": 5.295527417554187e-15
+          },
+          {
+            "state": [
+              4,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.7651097886905945e-05,
+            "minimum_sampled_pole_gap_EB": 0.024174469609943752,
+            "stimulated_number_gain": 3.074567144154954,
+            "log_number_envelope": -176.23226802418722
+          },
+          {
+            "state": [
+              5,
+              1,
+              1
+            ],
+            "isolated_number_gain": 13.095243002245724,
+            "minimum_gap_tau": 2.300111661150587,
+            "maximum_forced_number": 3.381550777636963e-13
+          },
+          {
+            "state": [
+              5,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.8183404584634617e-14,
+            "minimum_gap_tau": 2.3021773555595852,
+            "maximum_forced_number": 1.9427500808883093e-15
+          },
+          {
+            "state": [
+              5,
+              2,
+              2
+            ],
+            "isolated_number_gain": 1.0364427449334992e-05,
+            "minimum_sampled_pole_gap_EB": 0.0354480466728463,
+            "stimulated_number_gain": 1.3407474588771677,
+            "log_number_envelope": -177.96609499613544
+          },
+          {
+            "state": [
+              6,
+              1,
+              1
+            ],
+            "isolated_number_gain": 7.674250987146458,
+            "minimum_gap_tau": 2.6954173364579312,
+            "maximum_forced_number": 1.346632506627745e-13
+          },
+          {
+            "state": [
+              6,
+              3,
+              1
+            ],
+            "isolated_number_gain": 2.0481673686773646e-14,
+            "minimum_gap_tau": 2.696585444389009,
+            "maximum_forced_number": 9.787289834064103e-16
+          },
+          {
+            "state": [
+              6,
+              2,
+              2
+            ],
+            "isolated_number_gain": 6.427710181513638e-06,
+            "minimum_sampled_pole_gap_EB": 0.04157116060095188,
+            "stimulated_number_gain": 0.7190569210560179,
+            "log_number_envelope": -178.58778947067384
+          },
+          {
+            "state": [
+              7,
+              1,
+              1
+            ],
+            "isolated_number_gain": 4.869207571981576,
+            "minimum_gap_tau": 2.9336782630292215,
+            "maximum_forced_number": 6.91841714132077e-14
+          },
+          {
+            "state": [
+              7,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.461367242275619e-14,
+            "minimum_gap_tau": 2.9344047810295493,
+            "maximum_forced_number": 5.722310097027478e-16
+          },
+          {
+            "state": [
+              7,
+              2,
+              2
+            ],
+            "isolated_number_gain": 4.213662911731319e-06,
+            "minimum_sampled_pole_gap_EB": 0.04526249568642955,
+            "stimulated_number_gain": 0.43398975082659125,
+            "log_number_envelope": -178.87285885495055
+          },
+          {
+            "state": [
+              8,
+              1,
+              1
+            ],
+            "isolated_number_gain": 3.2778333289916013,
+            "minimum_gap_tau": 3.088269514332046,
+            "maximum_forced_number": 4.090672998647237e-14
+          },
+          {
+            "state": [
+              8,
+              3,
+              1
+            ],
+            "isolated_number_gain": 1.0572108419421927e-14,
+            "minimum_gap_tau": 3.088752582611011,
+            "maximum_forced_number": 3.664249313818468e-16
+          },
+          {
+            "state": [
+              8,
+              2,
+              2
+            ],
+            "isolated_number_gain": 2.895683961793151e-06,
+            "minimum_sampled_pole_gap_EB": 0.047657854320135765,
+            "stimulated_number_gain": 0.28320242196566076,
+            "log_number_envelope": -179.02364750179044
+          }
+        ],
+        "assumptions": "Linear tests on the two-211 track; hydrogenic profiles, secular diagonal shifts and same-n two-species mixing for the driven radial probe. The monopole uses the bare Coulomb Green function. Magnitudes add before taking the largest singular value. Distinct principal carriers are resolved; the energy scan is a sensitivity test, not a GR bound."
+      }
+    },
+    "calibrated_off": {
+      "trace": "calibrated_off.json.gz",
+      "sha256": "f248968e62ac9748d7fadbe263d7102d84e0f2bdd54b94ded7adf61dce37759b",
+      "formation_trace": "calibrated_formation.json.gz",
+      "formation_sha256": "5ffe80f8eb8ac28f5817931c521d2beab93de9ee7d6b312e254d5197d204c6f0",
+      "fraction": 0.032,
+      "postnewtonian": "leading",
+      "seed_log": -180.0,
+      "initial_spin": 0.6685802793289066,
+      "conversion": false,
+      "control_clock": false,
+      "clock_width": 30197.620799871074,
+      "absolute_start": 1456434485.574684,
+      "elapsed_in_clock_units": 60.00000000000042,
+      "initial_net": 5.719944152106408e-06,
+      "forecast": {
+        "source_file": "formation.json",
+        "resonance_file": "roots.json",
+        "crossings": 1,
+        "alpha": 0.08,
+        "deficit": 0.00023367585760774223,
+        "seed_ratio": 1.0,
+        "pump_population": [
+          0.49582174065717627,
+          0.35215742699548264
+        ],
+        "tau": 1457642390.4066787,
+        "T": 30197.620799871074,
+        "slope": -1.0966159176614592e-09,
+        "eta": -2.4462332039047547e-06,
+        "kappa": -0.05665948547009213,
+        "chirp": 0.0631451215673602,
+        "prediction": 0.008083233912313862,
+        "prediction_start_minus40": 0.008083210045525365,
+        "other_mode_gap": 0.008977008707559232
+      },
+      "measured": {
+        "net": 5.7199441444178525e-06,
+        "max_abs_net": 5.719944262924453e-06,
+        "bound_fraction": 0.41529489625155963,
+        "quadrupole_squared": 2.4403151276636402e-06,
+        "maximum_radial": 2.9219267639813297e-06
+      },
+      "crossings": [
+        {
+          "tau": 1457642390.4066787,
+          "N": 0.8479791676526589,
+          "branch": 0
+        }
+      ],
+      "slow_max_sampled_abs_net": 5.719944152106408e-06,
+      "number_balance_error_slow": 5.02282759828887e-09,
+      "max_slow_count_discrepancy": 2.0818408386080733e-09,
+      "slow_final_shell_count": 5.720236365582047e-06,
+      "number_balance_error_full": 2.632338791386246e-13,
+      "max_angular_seeded": 4.3110586712561076e-29,
+      "log_angular_pump_probe_at_end": -155.3523483128489,
+      "max_isolated_mobility_error": 0.00011335688963165502,
+      "mass_deficit_at_fixed_population": {
+        "0.25": 0.00023743939537031381,
+        "0.5": 0.0002358689922532764,
+        "0.75": 0.00023429331950920428,
+        "0.9": 0.00023334810935253297,
+        "0.95": 0.00023303315938957907,
+        "0.985": 0.00023281273259395175
+      },
+      "passive_gw_envelopes": {
+        "annihilation_211": 1.9777019791694573e-07,
+        "transition_311_to_211": 2.331496777727197e-10
+      }
+    }
+  }
+}
