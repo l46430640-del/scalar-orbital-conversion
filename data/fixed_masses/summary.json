@@ -1,0 +1,912 @@
+{
+  "deficit": 0.00023367585760774223,
+  "units": "tau = f alpha_ref^2 mu_A t; frequencies in 1/tau, counts in N_ref",
+  "growth_columns": [
+    "tau",
+    "A211",
+    "B211",
+    "lower_detuning",
+    "upper_detuning"
+  ],
+  "slow_columns": [
+    "tau",
+    "bound_B_plus_signed_horizon_B_plus_escaped_B"
+  ],
+  "passage_columns": [
+    "elapsed_tau",
+    "bound_B",
+    "signed_horizon_B",
+    "escaped_B",
+    "bound_n3",
+    "horizon_K_plus_escape_K",
+    "bound_number",
+    "radial_quadrupole_squared",
+    "bound_311"
+  ],
+  "mean_window_in_T": [
+    15,
+    20
+  ],
+  "traces_sha256": "5d66b798d6975969bba5a89f7a4f06cef0f044c37eaf49116a782008b705c96d",
+  "cases": {
+    "lighter": {
+      "alpha_ref": 0.0788,
+      "fraction": 0.032,
+      "alpha_initial": 0.08131928888122462,
+      "spin_initial": 0.6701189947998928,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [],
+      "width_tau": 32000.0,
+      "direct_start_tau": 1593365508.8190298,
+      "evolved": {
+        "mean_fraction": null,
+        "max_abs_fraction": 7.043681014814274e-09
+      }
+    },
+    "early": {
+      "alpha_ref": 0.0795,
+      "fraction": 0.032,
+      "alpha_initial": 0.08204163180211134,
+      "spin_initial": 0.6692015778397564,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [
+        {
+          "tau": 1486882082.13754,
+          "branch": 0,
+          "population": [
+            0.21989576712350184,
+            0.15634098013210646
+          ]
+        },
+        {
+          "tau": 1489489958.089731,
+          "branch": 1,
+          "population": [
+            0.26673846458951855,
+            0.1895785879680096
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.018943553221577404,
+        "kappa_T": -1543.243514579665,
+        "delta_c_T": -6.154950800473695e-13,
+        "nu_dot_T2": -1.0,
+        "mu_A_T": 115988440.95937285,
+        "width_tau": 23458.43020715124,
+        "predicted_fraction": 0.0022830100706722747
+      },
+      "width_tau": 23458.43020715124,
+      "direct_start_tau": 1485943744.929254,
+      "evolved": {
+        "mean_fraction": 0.002279101835619651,
+        "max_abs_fraction": 0.003237656055441425
+      }
+    },
+    "reference": {
+      "alpha_ref": 0.08,
+      "fraction": 0.032,
+      "alpha_initial": 0.08255759043278735,
+      "spin_initial": 0.6685802793289066,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [
+        {
+          "tau": 1457642390.4066787,
+          "branch": 0,
+          "population": [
+            0.49582174065717627,
+            0.35215742699548264
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.07387042267956948,
+        "kappa_T": -1710.9816569416469,
+        "delta_c_T": -4.5338803548817414e-11,
+        "nu_dot_T2": -0.9999999999999999,
+        "mu_A_T": 147449320.31187046,
+        "width_tau": 30197.620799871074,
+        "predicted_fraction": 0.008083233912313862
+      },
+      "newtonian_frequency_check": {
+        "samples": [
+          {
+            "pump_population": [
+              0.010202051669411776,
+              0.007297948330588341
+            ],
+            "mass": 1.0314104146761576,
+            "newton_reduced": [
+              0.03237275572888026,
+              0.033970846385703746
+            ],
+            "newton_self_consistent": [
+              0.03237272037801642,
+              0.033970806923704355
+            ],
+            "difference": [
+              -3.5350863840377666e-08,
+              -3.9461999390422164e-08
+            ],
+            "equivalent_deficit_shift": [
+              -3.619928457254673e-12,
+              -4.04090873757923e-12
+            ],
+            "basis_difference": [
+              1.9406698470447736e-13,
+              -1.509903313490213e-14
+            ]
+          },
+          {
+            "pump_population": [
+              0.1460505679456397,
+              0.10394943205435922
+            ],
+            "mass": 1.0239774526371725,
+            "newton_reduced": [
+              0.018809678078185548,
+              0.02167700487258996
+            ],
+            "newton_self_consistent": [
+              0.018796670876587207,
+              0.021674770799372745
+            ],
+            "difference": [
+              -1.3007201598341095e-05,
+              -2.2340732172138056e-06
+            ],
+            "equivalent_deficit_shift": [
+              -1.3319374436701282e-09,
+              -2.287690974426937e-10
+            ],
+            "basis_difference": [
+              2.460254222569347e-13,
+              1.4921397450962104e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.29079320389161173,
+              0.20670679610838805
+            ],
+            "mass": 1.0160648163400843,
+            "newton_reduced": [
+              0.003872898443382306,
+              0.00912614524813608
+            ],
+            "newton_self_consistent": [
+              0.003818314331047734,
+              0.009120486515428627
+            ],
+            "difference": [
+              -5.458411233457208e-05,
+              -5.658732707452402e-06
+            ],
+            "equivalent_deficit_shift": [
+              -5.589413103060182e-09,
+              -5.79454229243126e-10
+            ],
+            "basis_difference": [
+              4.1966430330830917e-13,
+              7.616129948928574e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.43996748012585607,
+              0.31253251987412434
+            ],
+            "mass": 1.0079122670355822,
+            "newton_reduced": [
+              -0.011567490479872641,
+              -0.0037136295912533904
+            ],
+            "newton_self_consistent": [
+              -0.011693715436943641,
+              -0.0037249573003417247
+            ],
+            "difference": [
+              -0.000126224957071,
+              -1.1327709088334269e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.2925435604070402e-08,
+              -1.1599574106454292e-09
+            ],
+            "basis_difference": [
+              1.956657058599376e-12,
+              3.625100220006061e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5277096723229617,
+              0.3747903276770441
+            ],
+            "mass": 1.003116585844533,
+            "newton_reduced": [
+              -0.02064755622457021,
+              -0.01124977762555673
+            ],
+            "newton_self_consistent": [
+              -0.020829464770715234,
+              -0.011265490848254789
+            ],
+            "difference": [
+              -0.00018190854614502303,
+              -1.5713222698058443e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.862743512525036e-08,
+              -1.6090340042811847e-09
+            ],
+            "basis_difference": [
+              3.928413150333654e-12,
+              7.295941628626679e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5759090193942633,
+              0.40909098060573656
+            ],
+            "mass": 1.0004789414551196,
+            "newton_reduced": [
+              -0.02563914392748519,
+              -0.015391053460863046
+            ],
+            "newton_self_consistent": [
+              -0.02585593605363279,
+              -0.015409509659502607
+            ],
+            "difference": [
+              -0.00021679212614759968,
+              -1.8456198639561425e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.219951371751421e-08,
+              -1.88991474069109e-09
+            ],
+            "basis_difference": [
+              5.5853099922842375e-12,
+              1.0335288180840507e-11
+            ]
+          },
+          {
+            "pump_population": [
+              0.49582174065717627,
+              0.35215742699548264
+            ],
+            "mass": 1.0048596881681975,
+            "newton_reduced": [
+              -0.017347808727795875,
+              -0.008511636392209277
+            ],
+            "newton_self_consistent": [
+              -0.017508321000118787,
+              -0.008525665671955895
+            ],
+            "difference": [
+              -0.0001605122723229123,
+              -1.4029279746618703e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.643645668586622e-08,
+              -1.4365982460537554e-09
+            ],
+            "basis_difference": [
+              2.715605518233133e-12,
+              5.359712673680406e-12
+            ]
+          }
+        ],
+        "has_crossing": true,
+        "shifted_local_prediction": {
+          "pump_population": [
+            0.49430517236328314,
+            0.3510813141430594
+          ],
+          "tau": 1457497893.9984539,
+          "T": 29901.541653650336,
+          "slope": -1.1184403835855808e-09,
+          "eta": -2.436010790336901e-06,
+          "kappa": -0.05668517425161853,
+          "chirp": 0.06474283664089428,
+          "prediction": 0.008035706343948783,
+          "prediction_start_minus40": 0.008035707223492974,
+          "other_mode_gap": 0.008949913869014442
+        },
+        "interpretation": "Newtonian detuning test at matched occupations and hole mass. The instantaneous 211 profiles and their density response are solved without expanding in cloud mass. The reference Hessian retains its ordinary virtual terms. Spin, relativistic interactions and dissipation are excluded on both sides."
+      },
+      "width_tau": 30197.620799871074,
+      "direct_start_tau": 1456434485.574684,
+      "evolved": {
+        "mean_fraction": 0.008141881447237615,
+        "max_abs_fraction": 0.011878650019702208
+      }
+    },
+    "heavier": {
+      "alpha_ref": 0.0804,
+      "fraction": 0.032,
+      "alpha_initial": 0.08297035697569259,
+      "spin_initial": 0.6681032039717776,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [],
+      "width_tau": 32000.0,
+      "direct_start_tau": 1441251005.6679387,
+      "evolved": {
+        "mean_fraction": null,
+        "max_abs_fraction": 1.1703945643248488e-07
+      }
+    },
+    "lower_spin": {
+      "alpha_ref": 0.08075,
+      "fraction": 0.016,
+      "alpha_initial": 0.08204077642427117,
+      "spin_initial": 0.4969186853315366,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [
+        {
+          "tau": 1302229456.1760783,
+          "branch": 0,
+          "population": [
+            0.4305858630163357,
+            0.31412530416475504
+          ]
+        },
+        {
+          "tau": 1310233423.9671443,
+          "branch": 1,
+          "population": [
+            0.5228199587291402,
+            0.38142035407035285
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.05420740330341326,
+        "kappa_T": -1577.9079112101817,
+        "delta_c_T": -1.0107805238547146e-11,
+        "nu_dot_T2": -1.0000000000000002,
+        "mu_A_T": 234293833.6567566,
+        "width_tau": 24443.641371575763,
+        "predicted_fraction": 0.006551514215112176
+      },
+      "width_tau": 24443.641371575763,
+      "direct_start_tau": 1301251710.5212152,
+      "evolved": {
+        "mean_fraction": 0.006541934823272328,
+        "max_abs_fraction": 0.009566317738238848
+      }
+    },
+    "lower_spin_miss": {
+      "alpha_ref": 0.08126,
+      "fraction": 0.016,
+      "alpha_initial": 0.0825589149232945,
+      "spin_initial": 0.49754136281065797,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [],
+      "newtonian_frequency_check": {
+        "samples": [
+          {
+            "pump_population": [
+              0.010088609285367084,
+              0.007411390714632916
+            ],
+            "mass": 1.0157049454875995,
+            "newton_reduced": [
+              0.06381721922301199,
+              0.06693302844487058
+            ],
+            "newton_self_consistent": [
+              0.06381720276282365,
+              0.06693300940484637
+            ],
+            "difference": [
+              -1.646018833734164e-08,
+              -1.904002421004858e-08
+            ],
+            "equivalent_deficit_shift": [
+              -8.695176921823916e-13,
+              -1.0057988141399404e-12
+            ],
+            "basis_difference": [
+              -7.167599846980011e-13,
+              -2.7533531010703882e-14
+            ]
+          },
+          {
+            "pump_population": [
+              0.14440273593616523,
+              0.10559726406382919
+            ],
+            "mass": 1.0119884869448075,
+            "newton_reduced": [
+              0.050764175082859964,
+              0.054519735947795855
+            ],
+            "newton_self_consistent": [
+              0.05075927513432088,
+              0.05451739813899259
+            ],
+            "difference": [
+              -4.899948539083265e-06,
+              -2.3378088032655064e-06
+            ],
+            "equivalent_deficit_shift": [
+              -2.5884223547130186e-10,
+              -1.2349592080714907e-10
+            ],
+            "basis_difference": [
+              4.707345624410664e-14,
+              2.930988785010413e-14
+            ]
+          },
+          {
+            "pump_population": [
+              0.2874909649679398,
+              0.21000903503205767
+            ],
+            "mass": 1.0080322238891466,
+            "newton_reduced": [
+              0.036272857358739176,
+              0.04191971568208632
+            ],
+            "newton_self_consistent": [
+              0.03625097016062728,
+              0.04191296924576626
+            ],
+            "difference": [
+              -2.1887198111893158e-05,
+              -6.746436320058391e-06
+            ],
+            "equivalent_deficit_shift": [
+              -1.1562022013695705e-09,
+              -3.563838772223936e-10
+            ],
+            "basis_difference": [
+              -1.6697754290362354e-13,
+              5.329070518200751e-15
+            ]
+          },
+          {
+            "pump_population": [
+              0.434933913653077,
+              0.317566086346924
+            ],
+            "mass": 1.0039560393136926,
+            "newton_reduced": [
+              0.02114111535308773,
+              0.029158579146663626
+            ],
+            "newton_self_consistent": [
+              0.02108925794967842,
+              0.02914499528594927
+            ],
+            "difference": [
+              -5.18574034093118e-05,
+              -1.3583860714354995e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.7393933052845234e-09,
+              -7.175742450332483e-10
+            ],
+            "basis_difference": [
+              5.062616992290714e-13,
+              6.616929226765933e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.5216254252360802,
+              0.38087457476393954
+            ],
+            "mass": 1.0015582674017878,
+            "newton_reduced": [
+              0.0122077683838219,
+              0.021693552012028133
+            ],
+            "newton_self_consistent": [
+              0.012132520477311282,
+              0.021674726890429596
+            ],
+            "difference": [
+              -7.524790651061881e-05,
+              -1.8825121598536887e-05
+            ],
+            "equivalent_deficit_shift": [
+              -3.97500834557502e-09,
+              -9.944464760636076e-10
+            ],
+            "basis_difference": [
+              4.805045250577678e-13,
+              9.85878045867139e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.5691811705878176,
+              0.41581882941218246
+            ],
+            "mass": 1.0002394880945478,
+            "newton_reduced": [
+              0.007289388298715664,
+              0.01759572704305052
+            ],
+            "newton_self_consistent": [
+              0.007199470213246073,
+              0.017573625362919287
+            ],
+            "difference": [
+              -8.991808546959107e-05,
+              -2.2101680131232648e-05
+            ],
+            "equivalent_deficit_shift": [
+              -4.749967895908352e-09,
+              -1.1675323214537745e-09
+            ],
+            "basis_difference": [
+              9.71667191151937e-13,
+              1.5969447986208252e-12
+            ]
+          }
+        ],
+        "has_crossing": false,
+        "shifted_local_prediction": null,
+        "interpretation": "Newtonian detuning test at matched occupations and hole mass. The instantaneous 211 profiles and their density response are solved without expanding in cloud mass. The reference Hessian retains its ordinary virtual terms. Spin, relativistic interactions and dissipation are excluded on both sides."
+      },
+      "width_tau": 32000.0,
+      "direct_start_tau": 1284012156.3280406,
+      "evolved": {
+        "mean_fraction": null,
+        "max_abs_fraction": 1.6088636781601928e-08
+      }
+    },
+    "small_light_seed": {
+      "alpha_ref": 0.08,
+      "fraction": 0.032,
+      "alpha_initial": 0.08255759043278735,
+      "spin_initial": 0.6685802793289066,
+      "seed_log": -180.0,
+      "seed_ratio": 0.1,
+      "crossings": [
+        {
+          "tau": 1462009471.6465166,
+          "branch": 0,
+          "population": [
+            0.801564764047234,
+            0.05687963390454662
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.021275091252017885,
+        "kappa_T": -1799.904528999044,
+        "delta_c_T": 2.8000141391804315e-11,
+        "nu_dot_T2": -1.0000000000000002,
+        "mu_A_T": 151691839.6949971,
+        "width_tau": 31066.488769535412,
+        "predicted_fraction": 0.002453921810797495
+      },
+      "width_tau": 31066.488769535412,
+      "direct_start_tau": 1460766812.095735,
+      "evolved": {
+        "mean_fraction": 0.002513621015071469,
+        "max_abs_fraction": 0.003616498392034885
+      }
+    },
+    "larger_seeds": {
+      "alpha_ref": 0.08,
+      "fraction": 0.032,
+      "alpha_initial": 0.08255759043278735,
+      "spin_initial": 0.6685802793289066,
+      "seed_log": -120.0,
+      "seed_ratio": 1.0,
+      "crossings": [
+        {
+          "tau": 973884220.0509943,
+          "branch": 0,
+          "population": [
+            0.4715683089555051,
+            0.37563026741947386
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.07442659339824509,
+        "kappa_T": -1705.2453913767017,
+        "delta_c_T": -6.665365969268053e-12,
+        "nu_dot_T2": -1.0000000000000002,
+        "mu_A_T": 147147743.6053117,
+        "width_tau": 30135.857890367835,
+        "predicted_fraction": 0.008148790737158015
+      },
+      "width_tau": 30135.857890367835,
+      "direct_start_tau": 972678785.7353796,
+      "evolved": {
+        "mean_fraction": 0.00819820882484901,
+        "max_abs_fraction": 0.011971359642948886
+      }
+    },
+    "edge_low": {
+      "alpha_ref": 0.0793684,
+      "fraction": 0.032,
+      "alpha_initial": 0.08190583140739617,
+      "spin_initial": 0.6693697773332259,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [
+        {
+          "tau": 1494441672.489612,
+          "branch": 0,
+          "population": [
+            0.14611283674800832,
+            0.1039505534861036
+          ]
+        },
+        {
+          "tau": 1496715924.3952987,
+          "branch": 1,
+          "population": [
+            0.178991366747634,
+            0.12729343087723083
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.012505090282639054,
+        "kappa_T": -1926.5592702579252,
+        "delta_c_T": 7.494543534164831e-12,
+        "nu_dot_T2": -0.9999999999999998,
+        "mu_A_T": 132247407.65313429,
+        "width_tau": 26658.296668726056,
+        "predicted_fraction": 0.001232689958888828
+      },
+      "evolved": null
+    },
+    "edge_high": {
+      "alpha_ref": 0.0801092,
+      "fraction": 0.032,
+      "alpha_initial": 0.08267027573098476,
+      "spin_initial": 0.6684482912054385,
+      "seed_log": -180.0,
+      "seed_ratio": 1.0,
+      "crossings": [
+        {
+          "tau": 1456469933.4092267,
+          "branch": 0,
+          "population": [
+            0.5554750543664881,
+            0.39454111920757046
+          ]
+        }
+      ],
+      "oscillator": {
+        "eta_T": -0.1406151758420928,
+        "kappa_T": -2738.0707941435867,
+        "delta_c_T": 5.925791631256898e-11,
+        "nu_dot_T2": -1.0,
+        "mu_A_T": 238996814.8561534,
+        "width_tau": 49080.26295614486,
+        "predicted_fraction": 0.009838921776573924
+      },
+      "newtonian_frequency_check": {
+        "samples": [
+          {
+            "pump_population": [
+              0.010201814786165195,
+              0.007298185213834758
+            ],
+            "mass": 1.0314103434362831,
+            "newton_reduced": [
+              0.03858953941917418,
+              0.040187635081745415
+            ],
+            "newton_self_consistent": [
+              0.038589500664325094,
+              0.040187592117354676
+            ],
+            "difference": [
+              -3.875484908683058e-08,
+              -4.296439073958602e-08
+            ],
+            "equivalent_deficit_shift": [
+              -3.979337936265351e-12,
+              -4.411572590451921e-12
+            ],
+            "basis_difference": [
+              3.9257486150745535e-13,
+              -8.881784197001252e-16
+            ]
+          },
+          {
+            "pump_population": [
+              0.1460471394010395,
+              0.10395286059896144
+            ],
+            "mass": 1.0239773987962284,
+            "newton_reduced": [
+              0.02502740493958161,
+              0.027894410166379113
+            ],
+            "newton_self_consistent": [
+              0.025013511883161144,
+              0.027891652455052984
+            ],
+            "difference": [
+              -1.3893056420466454e-05,
+              -2.7577113261290087e-06
+            ],
+            "equivalent_deficit_shift": [
+              -1.4265354598793604e-09,
+              -2.8316108966768916e-10
+            ],
+            "basis_difference": [
+              3.3217872896784684e-13,
+              1.7275070263167436e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.29078635042791207,
+              0.20671364957208546
+            ],
+            "mass": 1.016064780666238,
+            "newton_reduced": [
+              0.010093429492666051,
+              0.01534508179878764
+            ],
+            "newton_self_consistent": [
+              0.010035235427984457,
+              0.015337451283827797
+            ],
+            "difference": [
+              -5.819406468159441e-05,
+              -7.630514959843654e-06
+            ],
+            "equivalent_deficit_shift": [
+              -5.97535159365748e-09,
+              -7.834993134643469e-10
+            ],
+            "basis_difference": [
+              4.121147867408581e-13,
+              7.536193891155563e-13
+            ]
+          },
+          {
+            "pump_population": [
+              0.43995703943857817,
+              0.3125429605614003
+            ],
+            "mass": 1.0079122497018984,
+            "newton_reduced": [
+              -0.00534217906424491,
+              0.002507878784908621
+            ],
+            "newton_self_consistent": [
+              -0.005476712547618945,
+              0.002492089450326862
+            ],
+            "difference": [
+              -0.0001345334833740353,
+              -1.5789334581758994e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.381386347005911e-08,
+              -1.6212448137472128e-09
+            ],
+            "basis_difference": [
+              2.1365131885886512e-12,
+              3.796962744218035e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5276970411641029,
+              0.3748029588359037
+            ],
+            "mass": 1.0031165791277594,
+            "newton_reduced": [
+              -0.014418538389084964,
+              -0.005026282822622356
+            ],
+            "newton_self_consistent": [
+              -0.014612414787323669,
+              -0.005048396854085091
+            ],
+            "difference": [
+              -0.00019387639823870498,
+              -2.2114031462735356e-05
+            ],
+            "equivalent_deficit_shift": [
+              -1.9907178705023875e-08,
+              -2.2706630627373976e-09
+            ],
+            "basis_difference": [
+              3.7405634145670774e-12,
+              7.1094241604896524e-12
+            ]
+          },
+          {
+            "pump_population": [
+              0.5758950050344482,
+              0.4091049949655519
+            ],
+            "mass": 1.000478940519528,
+            "newton_reduced": [
+              -0.01940780547059756,
+              -0.009166316320961822
+            ],
+            "newton_self_consistent": [
+              -0.01963886076412802,
+              -0.009192389764967057
+            ],
+            "difference": [
+              -0.00023105529353045773,
+              -2.6073444005235077e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.3724698110955028e-08,
+              -2.677214524217557e-09
+            ],
+            "basis_difference": [
+              5.5502269447060826e-12,
+              1.0297984687213102e-11
+            ]
+          },
+          {
+            "pump_population": [
+              0.5554750543664881,
+              0.39454111920757046
+            ],
+            "mass": 1.0015974232450633,
+            "newton_reduced": [
+              -0.017292373639293937,
+              -0.0074110628773372675
+            ],
+            "newton_self_consistent": [
+              -0.017507270541880615,
+              -0.007435415717713223
+            ],
+            "difference": [
+              -0.00021489690258667815,
+              -2.435284037595551e-05
+            ],
+            "equivalent_deficit_shift": [
+              -2.2065558684878964e-08,
+              -2.500543386112295e-09
+            ],
+            "basis_difference": [
+              4.801492536898877e-12,
+              8.918199512208957e-12
+            ]
+          }
+        ],
+        "has_crossing": true,
+        "shifted_local_prediction": {
+          "pump_population": [
+            0.5534474634127317,
+            0.3930989611960642
+          ],
+          "tau": 1455971702.1673584,
+          "T": 47424.40888424379,
+          "slope": -4.446273230178674e-10,
+          "eta": -2.8506754000966585e-06,
+          "kappa": -0.05581581483028441,
+          "chirp": 0.02108749998121908,
+          "prediction": 0.009770939445865594,
+          "prediction_start_minus40": 0.009770983127331158,
+          "other_mode_gap": 0.01000182125395025
+        },
+        "interpretation": "Newtonian detuning test at matched occupations and hole mass. The instantaneous 211 profiles and their density response are solved without expanding in cloud mass. The reference Hessian retains its ordinary virtual terms. Spin, relativistic interactions and dissipation are excluded on both sides."
+      },
+      "evolved": null
+    }
+  }
+}

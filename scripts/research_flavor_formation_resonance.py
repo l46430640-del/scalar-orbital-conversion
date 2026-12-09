@@ -56,9 +56,11 @@ def calculate(path, *, global_scan=False):
     upper = next(r['scaled_time'] for r in data['checkpoints'] if r['target_fraction'] == (.99 if global_scan else .9))
     if global_scan:
         initial = formation['samples'][0]['scaled_time']
+        initial_number = sum(formation['samples'][0]['population'])
         def at_amount(amount):
             return brentq(lambda t: np.exp(spline(t)[:2]).sum()-amount, initial, upper, xtol=1e-12)
-        times = np.unique(np.r_[initial, [at_amount(n) for n in np.exp(np.linspace(-175., -5., 45))],
+        times = np.unique(np.r_[initial, [at_amount(n) for n in np.exp(np.linspace(-175., -5., 45))
+                                          if n > initial_number],
                                [at_amount(n) for n in np.linspace(.01, .985, 131)], upper])
         scans = [[response(t, branch) for t in times] for branch in (0, 1)]
     else:
